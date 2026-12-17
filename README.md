@@ -1,3 +1,5 @@
+**English** · [العربية](README.ar.md)
+
 # Lumi
 
 Lumi is a Python wallpaper browser with a local web interface and command-line
