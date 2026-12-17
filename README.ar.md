@@ -32,8 +32,8 @@ PYTHONPATH=src python3 -m lumi --check-sources    # فحص المصادر
 - `lumi-web/`: صفحة الهبوط العامة.
 - معرّف تطبيق سطح المكتب: `io.github.abdullah4xx.Lumi`.
 
-</div>
-
 ## الترخيص
 
 هذا المشروع تحت [رخصة MIT](LICENSE).
+
+</div>
