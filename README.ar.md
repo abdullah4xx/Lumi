@@ -33,3 +33,7 @@ PYTHONPATH=src python3 -m lumi --check-sources    # فحص المصادر
 - معرّف تطبيق سطح المكتب: `io.github.abdullah4xx.Lumi`.
 
 </div>
+
+## الترخيص
+
+هذا المشروع تحت [رخصة MIT](LICENSE).

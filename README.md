@@ -125,3 +125,7 @@ The AppImage embeds the block map used for differential updates. Keep
 `package.json` and `src/lumi/__init__.py` versions in sync, and increment the
 version for each new release. The separate `deploy_and_build.sh` script is for
 the Python command-line package, not the Electron desktop release.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
